@@ -1,0 +1,100 @@
+mkdir -p proyecto_sis133
+cd proyecto_sis133
+
+# --- DIRECTORIO obj ---
+mkdir -p obj
+touch obj/program1.000 obj/main.oo
+
+chown jos123:programacion obj
+chmod 777 obj                  # rwxrwxrwx
+
+chown jos123:desarrollo obj/program1.000
+chmod 775 obj/program1.000     # rwxrwxr-x
+
+chown kat3:backend obj/main.oo
+chmod 764 obj/main.oo          # rwxrw-r--
+
+# --- DIRECTORIO source ---
+mkdir -p source
+touch source/main.c source/generate.c source/loads.c
+
+chown vert4:backend source
+chmod 744 source               # rwxr--r--
+
+chown lucck5:backend source/main.c
+chmod 770 source/main.c        # rwxrwx---
+
+chown vert4:programacion source/generate.c
+chmod 755 source/generate.c    # rwxr-xr-x
+
+chown morX:backend source/loads.c
+chmod 665 source/loads.c       # rw-rw-r-x
+
+# --- DIRECTORIO css ---
+mkdir -p css
+touch css/style.css
+
+chown luck5:disenio css
+chmod 756 css                  # rwxr-xrw-
+
+chown jos123:disenio css/style.css
+chmod 534 css/style.css        # r-x-wx-r--
+
+# --- DIRECTORIO html ---
+mkdir -p html
+touch html/index.html html/dashboard.html html/login.html
+
+chown kat3:frontend html
+chmod 755 html                 # rwxr-xr-x
+
+chown kat3:frontend html/index.html
+chmod 666 html/index.html      # rw-rw-rw-
+
+chown luck5:frontend html/dashboard.html
+chmod 764 html/dashboard.html  # rwxrw-r--
+
+chown vert4:frontend html/login.html
+chmod 655 html/login.html      # rw-r-xr-x
+
+# --- DIRECTORIO code ---
+mkdir -p code
+touch code/process.cpp code/bsp.java code/clear.py
+
+chown fros1:codificacion code
+chmod 556 code                 # r-xr-xrw-
+
+chown luck5:programacion code/process.cpp
+chmod 766 code/process.cpp     # rwxrw-rw-
+
+chown jos123:programacion code/bsp.java
+chmod 766 code/bsp.java        # rwxrw-rw-
+
+chown fros1:programacion code/clear.py
+chmod 765 code/clear.py        # rwxrw-r-x
+
+# --- DIRECTORIO resource ---
+mkdir -p resource
+touch resource/image1.png resource/image2.jpeg resource/image3.gif
+
+chown morx:disenio resource
+chmod 732 resource             # rwx-wx-w-
+
+chown fros1:programacion resource/image1.png
+chmod 654 resource/image1.png  # rw-r-xr--
+
+chown kat3:disenio resource/image2.jpeg
+chmod 567 resource/image2.jpeg # r-xrw-rwx
+
+chown moxX:disenio resource/image3.gif
+chmod 654 resource/image3.gif  # rw-r-xr--
+
+# --- ARCHIVO SUELTO config.rc ---
+touch config.rc
+chown vert4:configu config.rc
+chmod 724 config.rc            # rwx-w-r--
+
+
+### Paso 3: Verificar para tu captura de pantalla
+Para mostrarle al docente que todo quedó con los permisos, dueños y grupos exactos dentro de `proyecto_sis133`, ejecuta:
+
+ls -laR proyecto_sis133
